@@ -1,0 +1,3 @@
+# Maquette de validation : aucune indexation. À remplacer à la mise en ligne.
+User-agent: *
+Disallow: /

@@ -1,0 +1,11 @@
+{
+  "name": "EP SERVICE",
+  "short_name": "EP SERVICE",
+  "icons": [
+    { "src": "/ep-service-refonte/ep-service-refonte/medias/logo/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/ep-service-refonte/ep-service-refonte/medias/logo/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#0E1410",
+  "background_color": "#0E1410",
+  "display": "browser"
+}
